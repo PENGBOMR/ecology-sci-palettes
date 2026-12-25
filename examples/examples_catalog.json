@@ -1,0 +1,2774 @@
+[
+  {
+    "id": 1,
+    "code": "001",
+    "palette_zh": "松烟青峦",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A01",
+    "arch_slug": "mantel_matrix",
+    "arch_zh": "Mantel 矩阵关联网络",
+    "study_zh": "亚热带常绿林通量塔微气象因子 Mantel 关联分析",
+    "study_en": "Mantel links between canopy carbon fluxes and micrometeorology in a subtropical forest",
+    "script_name": "ex_001_forest_flux_mantel_matrix.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_001_forest_flux_mantel_matrix.png",
+    "spec": {
+      "guilds": [
+        "GPP",
+        "Reco",
+        "NEP"
+      ],
+      "vars": [
+        "PAR",
+        "VPD",
+        "Tair",
+        "SWC",
+        "LAI",
+        "Wind",
+        "Prcp"
+      ],
+      "bar_xl": "Partial Mantel r"
+    }
+  },
+  {
+    "id": 2,
+    "code": "002",
+    "palette_zh": "杉影岚光",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A02",
+    "arch_slug": "meta_forest",
+    "arch_zh": "Meta 分析森林图与漏斗图",
+    "study_zh": "氮沉降对全球森林土壤呼吸影响的 Meta 森林图",
+    "study_en": "Meta-analysis forest and funnel plots of N deposition effects on forest soil respiration",
+    "script_name": "ex_002_forest_flux_meta_forest.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_002_forest_flux_meta_forest.png",
+    "spec": {
+      "groups": [
+        "Boreal",
+        "Temperate",
+        "Subtropical",
+        "Tropical",
+        "Conifer",
+        "Broadleaf",
+        "Mixed",
+        "Young stand",
+        "Old-growth"
+      ],
+      "xl": "Response ratio (lnRR)"
+    }
+  },
+  {
+    "id": 3,
+    "code": "003",
+    "palette_zh": "苔痕暮霭",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A03",
+    "arch_slug": "ternary_stoich",
+    "arch_zh": "三元化学计量相图",
+    "study_zh": "不同林龄针阔混交林叶片 C-N-P 三元计量特征",
+    "study_en": "Ternary leaf C-N-P stoichiometry across stand ages in mixed forests",
+    "script_name": "ex_003_forest_flux_ternary_stoich.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_003_forest_flux_ternary_stoich.png",
+    "spec": {
+      "verts": [
+        "C (scaled)",
+        "N (scaled)",
+        "P (scaled)"
+      ],
+      "groups": [
+        "Sapling",
+        "Young",
+        "Mid-age",
+        "Mature",
+        "Old"
+      ],
+      "ratio_yl": "log(N:P ratio)"
+    }
+  },
+  {
+    "id": 4,
+    "code": "004",
+    "palette_zh": "寒柯凝翠",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A04",
+    "arch_slug": "taylor_benchmark",
+    "arch_zh": "泰勒图与季节偏差评估",
+    "study_zh": "五套陆面模型模拟温带森林 GPP 的泰勒评估",
+    "study_en": "Taylor diagram benchmark of five land surface models for temperate forest GPP",
+    "script_name": "ex_004_forest_flux_taylor_benchmark.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_004_forest_flux_taylor_benchmark.png",
+    "spec": {
+      "models": [
+        "CLM5",
+        "ORCHIDEE",
+        "LPJ-GUESS",
+        "CABLE",
+        "JULES"
+      ],
+      "bias_yl": "GPP bias (g C m$^{-2}$ d$^{-1}$)"
+    }
+  },
+  {
+    "id": 5,
+    "code": "005",
+    "palette_zh": "空山新雨",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A05",
+    "arch_slug": "raincloud_diff",
+    "arch_zh": "云雨分布与均值差置信区间",
+    "study_zh": "干旱胁迫下不同树种液流密度的云雨对比",
+    "study_en": "Raincloud distributions of sap flux density across tree species under drought",
+    "script_name": "ex_005_forest_flux_raincloud_diff.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_005_forest_flux_raincloud_diff.png",
+    "spec": {
+      "groups": [
+        "Pinus",
+        "Quercus",
+        "Fagus",
+        "Acer",
+        "Betula"
+      ],
+      "xl": "Sap flux (g m$^{-2}$ s$^{-1}$)",
+      "diff_xl": "Diff. vs Pinus"
+    }
+  },
+  {
+    "id": 6,
+    "code": "006",
+    "palette_zh": "幽篁月影",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A06",
+    "arch_slug": "sem_path",
+    "arch_zh": "结构方程路径与总效应分解",
+    "study_zh": "冠层结构与水热条件对森林生产力影响路径分析",
+    "study_en": "Path diagram linking climate, canopy LAI, stomatal conductance, and forest GPP",
+    "script_name": "ex_006_forest_flux_sem_path.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_006_forest_flux_sem_path.png",
+    "spec": {
+      "nodes": [
+        "Climate\n(VPD+T)",
+        "Canopy\nLAI",
+        "Soil\nSWC",
+        "Stomatal\ngs",
+        "Forest\nGPP"
+      ],
+      "r2": [
+        "-",
+        "0.52",
+        "0.41",
+        "0.68",
+        "0.81"
+      ],
+      "eff_yl": "Standardized effect"
+    }
+  },
+  {
+    "id": 7,
+    "code": "007",
+    "palette_zh": "层林秋霁",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A07",
+    "arch_slug": "piecewise_threshold",
+    "arch_zh": "分段阈值回归与 ΔAIC 剖面",
+    "study_zh": "饱和水汽压差对温带森林气孔导度的阈值响应",
+    "study_en": "Piecewise VPD threshold governing canopy stomatal conductance in temperate forest",
+    "script_name": "ex_007_forest_flux_piecewise_threshold.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_007_forest_flux_piecewise_threshold.png",
+    "spec": {
+      "xl": "VPD (kPa)",
+      "yl": "Canopy gs (mol m$^{-2}$ s$^{-1}$)",
+      "tau": 1.45,
+      "zones": [
+        "Humid",
+        "Transition",
+        "Dry"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "code": "008",
+    "palette_zh": "枫冷松青",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A08",
+    "arch_slug": "alluvial_budget",
+    "arch_zh": "桑基通量分配与周转时间",
+    "study_zh": "成熟森林生态系统年度碳分配与周转桑基图",
+    "study_en": "Annual carbon allocation Sankey budget and residence time in a mature forest",
+    "script_name": "ex_008_forest_flux_alluvial_budget.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_008_forest_flux_alluvial_budget.png",
+    "spec": {
+      "src": [
+        "GPP\n100%",
+        "Import\n0%",
+        "Reserve\n0%"
+      ],
+      "mid": [
+        "Foliage",
+        "Wood",
+        "Roots"
+      ],
+      "dst": [
+        "Growth",
+        "Aut. Resp",
+        "Litter",
+        "SOC"
+      ],
+      "bar_yl": "Turnover time (yr)"
+    }
+  },
+  {
+    "id": 9,
+    "code": "009",
+    "palette_zh": "翠微云深",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A09",
+    "arch_slug": "hovmoller_wave",
+    "arch_zh": "Hovmöller 时空演变与纬向均值",
+    "study_zh": "北半球森林净碳吸收的纬向季节演变特征",
+    "study_en": "Latitudinal-seasonal Hovmoller wave of Northern Hemisphere forest carbon uptake",
+    "script_name": "ex_009_forest_flux_hovmoller_wave.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_009_forest_flux_hovmoller_wave.png",
+    "spec": {
+      "cb_label": "NEP (g C m$^{-2}$ d$^{-1}$)",
+      "z_xl": "Zonal mean NEP"
+    }
+  },
+  {
+    "id": 10,
+    "code": "010",
+    "palette_zh": "栖霞林雾",
+    "theme_id": "theme_01_forest_flux",
+    "theme_short": "forest_flux",
+    "theme_zh": "森林碳通量与冠层生理",
+    "theme_en": "Forest Carbon Flux & Canopy Physiology",
+    "arch_id": "A10",
+    "arch_slug": "eco_network_zp",
+    "arch_zh": "生态共现网络与 Zi-Pi 角色",
+    "study_zh": "冠层内生菌与叶际微生物共现网络角色划分",
+    "study_en": "Phyllosphere microbial co-occurrence network and Zi-Pi topological roles across stands",
+    "script_name": "ex_010_forest_flux_eco_network_zp.py",
+    "fig_rel": "examples/figures/theme_01_forest_flux/ex_010_forest_flux_eco_network_zp.png",
+    "spec": {
+      "clusters": [
+        "Cluster I",
+        "Cluster II",
+        "Cluster III",
+        "Cluster IV"
+      ],
+      "role_title": "Taxa Zi-Pi roles"
+    }
+  },
+  {
+    "id": 11,
+    "code": "011",
+    "palette_zh": "远山苔原",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A11",
+    "arch_slug": "hysteresis_loop",
+    "arch_zh": "昼夜与季节滞回环",
+    "study_zh": "土壤呼吸与土温在四个湿润梯度下的滞回环",
+    "study_en": "Temperature hysteresis loops of soil respiration across four soil moisture regimes",
+    "script_name": "ex_011_soil_microbiome_hysteresis_loop.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_011_soil_microbiome_hysteresis_loop.png",
+    "spec": {
+      "groups": [
+        "Dry",
+        "Sub-dry",
+        "Moist",
+        "Wet"
+      ],
+      "xl": "Soil temperature (°C)",
+      "yl": "Rs (μmol m$^{-2}$ s$^{-1}$)",
+      "area_yl": "Hysteresis index"
+    }
+  },
+  {
+    "id": 12,
+    "code": "012",
+    "palette_zh": "壤脉沉金",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A12",
+    "arch_slug": "density_validation",
+    "arch_zh": "核密度 1:1 验证与 Bland-Altman",
+    "study_zh": "机器学习反演农林土壤有机碳密度验证图",
+    "study_en": "Kernel-density 1:1 validation and Bland-Altman residual check for soil organic carbon",
+    "script_name": "ex_012_soil_microbiome_density_validation.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_012_soil_microbiome_density_validation.png",
+    "spec": {
+      "xl": "Observed SOC (g kg$^{-1}$)",
+      "yl": "Predicted SOC (g kg$^{-1}$)",
+      "diff_yl": "Pred - Obs (g kg$^{-1}$)"
+    }
+  },
+  {
+    "id": 13,
+    "code": "013",
+    "palette_zh": "褐土春霖",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A13",
+    "arch_slug": "depth_profile",
+    "arch_zh": "垂直剖面与分层储量占比",
+    "study_zh": "不同植被恢复阶段土壤团聚体有机碳垂直剖面",
+    "study_en": "Vertical depth profiles of aggregate-protected SOC across forest restoration stages",
+    "script_name": "ex_013_soil_microbiome_depth_profile.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_013_soil_microbiome_depth_profile.png",
+    "spec": {
+      "groups": [
+        "Bare",
+        "Grass",
+        "Shrub",
+        "YoungF",
+        "MatureF"
+      ],
+      "xl": "SOC (g kg$^{-1}$)",
+      "yl": "Soil depth (cm)",
+      "stack_cats": [
+        "0-10",
+        "10-20",
+        "20-40",
+        "40-60"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "code": "014",
+    "palette_zh": "岩骨苔衣",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A14",
+    "arch_slug": "vpa_venn_hp",
+    "arch_zh": "方差分解韦恩图与层次分割",
+    "study_zh": "气候土壤与微生物群落对有机碳分解的方差分解",
+    "study_en": "Variation partitioning of soil organic carbon decomposition among climate, soil, and microbes",
+    "script_name": "ex_014_soil_microbiome_vpa_venn_hp.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_014_soil_microbiome_vpa_venn_hp.png",
+    "spec": {
+      "sets": [
+        "Climate",
+        "Soil\nprops",
+        "Microbial\nguilds"
+      ],
+      "preds": [
+        "MAT",
+        "MAP",
+        "pH",
+        "Clay",
+        "TN",
+        "F:B",
+        "BG"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "code": "015",
+    "palette_zh": "腐殖暗香",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A15",
+    "arch_slug": "lorenz_equity",
+    "arch_zh": "洛伦兹公平曲线与分位梯度",
+    "study_zh": "高寒草甸土壤酶活性在放牧梯度下的洛伦兹分布",
+    "study_en": "Lorenz inequality curves of soil extracellular enzyme activity along grazing intensity",
+    "script_name": "ex_015_soil_microbiome_lorenz_equity.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_015_soil_microbiome_lorenz_equity.png",
+    "spec": {
+      "groups": [
+        "Ungrazed",
+        "Light",
+        "Moderate",
+        "Heavy"
+      ],
+      "xl": "Cum. plot share",
+      "yl": "Cum. enzyme share",
+      "dec_yl": "Enzyme index"
+    }
+  },
+  {
+    "id": 16,
+    "code": "016",
+    "palette_zh": "赭石清泉",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A16",
+    "arch_slug": "whittaker_rarefaction",
+    "arch_zh": "物种多度曲线与稀疏外推",
+    "study_zh": "黑土与红壤根际细菌多度排序及稀疏外推曲线",
+    "study_en": "Rhizosphere bacterial rank-abundance and rarefaction curves across five soil orders",
+    "script_name": "ex_016_soil_microbiome_whittaker_rarefaction.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_016_soil_microbiome_whittaker_rarefaction.png",
+    "spec": {
+      "groups": [
+        "Mollisol",
+        "Alfisol",
+        "Ultisol",
+        "Aridisol",
+        "Histosol"
+      ],
+      "rar_xl": "Sampled reads (k)",
+      "rar_yl": "ASV richness"
+    }
+  },
+  {
+    "id": 17,
+    "code": "017",
+    "palette_zh": "砂砾微光",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A17",
+    "arch_slug": "upset_drivers",
+    "arch_zh": "UpSet 多因子组合与交互检验",
+    "study_zh": "凋落物添加与养分耦合驱动土壤激发效应 UpSet",
+    "study_en": "UpSet matrix of multi-factor substrate and nutrient additions driving soil priming effect",
+    "script_name": "ex_017_soil_microbiome_upset_drivers.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_017_soil_microbiome_upset_drivers.png",
+    "spec": {
+      "factors": [
+        "Glucose",
+        "N add",
+        "P add",
+        "Warming"
+      ],
+      "bar_yl": "Priming (μg C g$^{-1}$)",
+      "int_yl": "Cumulative C loss"
+    }
+  },
+  {
+    "id": 18,
+    "code": "018",
+    "palette_zh": "泥销残雪",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A18",
+    "arch_slug": "bifurcation_ews",
+    "arch_zh": "折叠分岔稳态与临界预警信号",
+    "study_zh": "长期酸化导致土壤微生物多样性稳态跃变预警",
+    "study_en": "Fold bifurcation and early-warning signals of microbial collapse under soil acidification",
+    "script_name": "ex_018_soil_microbiome_bifurcation_ews.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_018_soil_microbiome_bifurcation_ews.png",
+    "spec": {
+      "xl": "Soil pH stress index",
+      "yl": "Shannon index",
+      "ews_t": "Time (yr)"
+    }
+  },
+  {
+    "id": 19,
+    "code": "019",
+    "palette_zh": "矿脉青灰",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A19",
+    "arch_slug": "wavelet_spectrum",
+    "arch_zh": "连续小波功率谱与全局周期",
+    "study_zh": "多年定位观测土壤 CO2 通量小波周期特征",
+    "study_en": "Continuous wavelet power spectrum of multi-year soil CO2 efflux observations",
+    "script_name": "ex_019_soil_microbiome_wavelet_spectrum.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_019_soil_microbiome_wavelet_spectrum.png",
+    "spec": {
+      "t_xl": "Observation time (yr)",
+      "p_yl": "Period (log$_2$ d)",
+      "g_xl": "Global power"
+    }
+  },
+  {
+    "id": 20,
+    "code": "020",
+    "palette_zh": "沃野秋壤",
+    "theme_id": "theme_02_soil_microbiome",
+    "theme_short": "soil_microbiome",
+    "theme_zh": "土壤生物地球化学与微生物组",
+    "theme_en": "Soil Biogeochemistry & Microbiome",
+    "arch_id": "A20",
+    "arch_slug": "dumbbell_shift",
+    "arch_zh": "配对哑铃变幅与速率分布",
+    "study_zh": "保护性耕作十年后十种土壤胞外酶活性哑铃变化",
+    "study_en": "Paired dumbbell shifts in ten soil enzyme activities after 10 years of no-till",
+    "script_name": "ex_020_soil_microbiome_dumbbell_shift.py",
+    "fig_rel": "examples/figures/theme_02_soil_microbiome/ex_020_soil_microbiome_dumbbell_shift.png",
+    "spec": {
+      "items": [
+        "BG",
+        "CBH",
+        "XYL",
+        "NAG",
+        "LAP",
+        "AP",
+        "PPO",
+        "PER",
+        "URE",
+        "CAT"
+      ],
+      "xl": "Activity (nmol g$^{-1}$ h$^{-1}$)",
+      "pair": [
+        "CT (2015)",
+        "NT (2025)"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "code": "021",
+    "palette_zh": "蒹葭苍露",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A21",
+    "arch_slug": "rsm_contour_slice",
+    "arch_zh": "双因子响应曲面与边际切片",
+    "study_zh": "水位与温度双因子调控泥炭地甲烷排放响应曲面",
+    "study_en": "Response surface of peatland CH4 emissions across water-table depth and temperature",
+    "script_name": "ex_021_wetland_ghg_rsm_contour_slice.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_021_wetland_ghg_rsm_contour_slice.png",
+    "spec": {
+      "xl": "WTD (cm)",
+      "yl": "Peat Temp (°C)",
+      "cb_label": "CH$_4$ (mg m$^{-2}$ h$^{-1}$)",
+      "slice_lab": [
+        "5°C",
+        "15°C",
+        "25°C"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "code": "022",
+    "palette_zh": "汀洲白沙",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A22",
+    "arch_slug": "stacked_turnover",
+    "arch_zh": "群落周转冲积堆叠与多样性",
+    "study_zh": "滨海盐沼从光滩到高潮带植物群落演替堆叠图",
+    "study_en": "Alluvial stacked plant community turnover along a coastal salt marsh elevation gradient",
+    "script_name": "ex_022_wetland_ghg_stacked_turnover.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_022_wetland_ghg_stacked_turnover.png",
+    "spec": {
+      "stages": [
+        "Mud",
+        "Low",
+        "Mid-L",
+        "Mid",
+        "Mid-H",
+        "High",
+        "Up"
+      ],
+      "taxa": [
+        "Spartina",
+        "Suaeda",
+        "Phrag.",
+        "Scirpus",
+        "Carex"
+      ],
+      "div_yl": "Diversity index"
+    }
+  },
+  {
+    "id": 23,
+    "code": "023",
+    "palette_zh": "芦雪寒江",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A23",
+    "arch_slug": "spatial_field_zonal",
+    "arch_zh": "区域格网异常场与纬向带状",
+    "study_zh": "中国东部湿地蓝碳埋藏速率异常空间场与纬向带",
+    "study_en": "Spatial anomaly field and latitudinal gradient of coastal wetland blue carbon burial",
+    "script_name": "ex_023_wetland_ghg_spatial_field_zonal.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_023_wetland_ghg_spatial_field_zonal.png",
+    "spec": {
+      "cb_label": "Burial rate (g C m$^{-2}$ yr$^{-1}$)",
+      "z_xl": "Zonal burial rate"
+    }
+  },
+  {
+    "id": 24,
+    "code": "024",
+    "palette_zh": "红树潮生",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A24",
+    "arch_slug": "allometric_sma",
+    "arch_zh": "异速生长标度与 SMA 斜率",
+    "study_zh": "河口湿生植物根冠生物量异速生长标度关系",
+    "study_en": "Allometric scaling of root versus shoot biomass across five wetland macrophyte guilds",
+    "script_name": "ex_024_wetland_ghg_allometric_sma.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_024_wetland_ghg_allometric_sma.png",
+    "spec": {
+      "groups": [
+        "Reed",
+        "Cordgrass",
+        "Mangrove",
+        "Sedge",
+        "Rush"
+      ],
+      "xl": "log$_{10}$(Shoot mass)",
+      "yl": "log$_{10}$(Root mass)"
+    }
+  },
+  {
+    "id": 25,
+    "code": "025",
+    "palette_zh": "泥炭暮云",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A25",
+    "arch_slug": "circular_diel_overlap",
+    "arch_zh": "24 小时昼夜节律与生态位重叠",
+    "study_zh": "红树林潮间带底栖动物昼夜活动节律与重叠度",
+    "study_en": "Circular 24-hour diel activity rose and niche overlap of mangrove benthic guilds",
+    "script_name": "ex_025_wetland_ghg_circular_diel_overlap.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_025_wetland_ghg_circular_diel_overlap.png",
+    "spec": {
+      "guilds": [
+        "Grapsid",
+        "Fiddler",
+        "Snail",
+        "Bivalve"
+      ],
+      "ov_pair": [
+        "Grapsid",
+        "Fiddler"
+      ],
+      "yl": "Kernel density"
+    }
+  },
+  {
+    "id": 26,
+    "code": "026",
+    "palette_zh": "鸥波烟浦",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A01",
+    "arch_slug": "mantel_matrix",
+    "arch_zh": "Mantel 矩阵关联网络",
+    "study_zh": "河口沉积物产甲烷菌群与孔隙水因子 Mantel 关联",
+    "study_en": "Mantel network between methanogen guilds and porewater chemistry across estuarine zones",
+    "script_name": "ex_026_wetland_ghg_mantel_matrix.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_026_wetland_ghg_mantel_matrix.png",
+    "spec": {
+      "guilds": [
+        "McrA",
+        "PmoA",
+        "SRB"
+      ],
+      "vars": [
+        "Sal",
+        "Eh",
+        "SO4",
+        "DOC",
+        "NH4",
+        "Temp",
+        "WTD"
+      ],
+      "bar_xl": "Partial Mantel r"
+    }
+  },
+  {
+    "id": 27,
+    "code": "027",
+    "palette_zh": "菰蒲秋水",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A02",
+    "arch_slug": "meta_forest",
+    "arch_zh": "Meta 分析森林图与漏斗图",
+    "study_zh": "全球湿地恢复后甲烷与二氧化碳通量变化 Meta",
+    "study_en": "Meta-analysis of wetland restoration effects on net radiative greenhouse gas balance",
+    "script_name": "ex_027_wetland_ghg_meta_forest.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_027_wetland_ghg_meta_forest.png",
+    "spec": {
+      "groups": [
+        "Coastal",
+        "Peatland",
+        "Riverine",
+        "Lacustrine",
+        "Constructed",
+        "Tropical",
+        "Temperate",
+        "Boreal",
+        "Inland"
+      ],
+      "xl": "Effect size (lnRR)"
+    }
+  },
+  {
+    "id": 28,
+    "code": "028",
+    "palette_zh": "泽国微澜",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A03",
+    "arch_slug": "ternary_stoich",
+    "arch_zh": "三元化学计量相图",
+    "study_zh": "湿地沉积物孔隙水氮磷硫形态三元构成特征",
+    "study_en": "Ternary composition of porewater nitrogen, phosphorus, and sulfur pools in wetlands",
+    "script_name": "ex_028_wetland_ghg_ternary_stoich.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_028_wetland_ghg_ternary_stoich.png",
+    "spec": {
+      "verts": [
+        "N pool",
+        "P pool",
+        "S pool"
+      ],
+      "groups": [
+        "Open water",
+        "Mudflat",
+        "Low marsh",
+        "High marsh",
+        "Swamp"
+      ],
+      "ratio_yl": "log(N:S ratio)"
+    }
+  },
+  {
+    "id": 29,
+    "code": "029",
+    "palette_zh": "汐落青滩",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A04",
+    "arch_slug": "taylor_benchmark",
+    "arch_zh": "泰勒图与季节偏差评估",
+    "study_zh": "四类湿地温室气体模型模拟年通量泰勒评估",
+    "study_en": "Taylor diagram comparing five process models on annual wetland CH4 emissions",
+    "script_name": "ex_029_wetland_ghg_taylor_benchmark.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_029_wetland_ghg_taylor_benchmark.png",
+    "spec": {
+      "models": [
+        "CLM-CH4",
+        "LPX-Bern",
+        "PEAT-VM",
+        "DLEM",
+        "TEM-MDM"
+      ],
+      "bias_yl": "CH$_4$ bias (mg m$^{-2}$ d$^{-1}$)"
+    }
+  },
+  {
+    "id": 30,
+    "code": "030",
+    "palette_zh": "寒塘鹤影",
+    "theme_id": "theme_03_wetland_ghg",
+    "theme_short": "wetland_ghg",
+    "theme_zh": "湿地水文与温室气体通量",
+    "theme_en": "Wetland Hydrology & GHG Fluxes",
+    "arch_id": "A05",
+    "arch_slug": "raincloud_diff",
+    "arch_zh": "云雨分布与均值差置信区间",
+    "study_zh": "不同水文周期芦苇湿地孔隙水 DOC 云雨分布",
+    "study_en": "Raincloud distributions of porewater DOC across wetland hydroperiod treatments",
+    "script_name": "ex_030_wetland_ghg_raincloud_diff.py",
+    "fig_rel": "examples/figures/theme_03_wetland_ghg/ex_030_wetland_ghg_raincloud_diff.png",
+    "spec": {
+      "groups": [
+        "Flooded",
+        "Tidal",
+        "Intermit.",
+        "Drained",
+        "Rewetted"
+      ],
+      "xl": "DOC (mg L$^{-1}$)",
+      "diff_xl": "Diff. vs Flooded"
+    }
+  },
+  {
+    "id": 31,
+    "code": "031",
+    "palette_zh": "晴荫街树",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A06",
+    "arch_slug": "sem_path",
+    "arch_zh": "结构方程路径与总效应分解",
+    "study_zh": "城市绿地景观形态与微气候对公园降温的影响路径",
+    "study_en": "Structural equation path diagram explaining urban park cooling intensity",
+    "script_name": "ex_031_urban_cooling_sem_path.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_031_urban_cooling_sem_path.png",
+    "spec": {
+      "nodes": [
+        "Park\nArea",
+        "Canopy\nNDVI",
+        "Water\nRatio",
+        "Air\nFlow",
+        "Cooling\nΔLST"
+      ],
+      "r2": [
+        "-",
+        "0.49",
+        "0.33",
+        "0.58",
+        "0.79"
+      ],
+      "eff_yl": "Standardized effect"
+    }
+  },
+  {
+    "id": 32,
+    "code": "032",
+    "palette_zh": "碧瓦凉风",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A07",
+    "arch_slug": "piecewise_threshold",
+    "arch_zh": "分段阈值回归与 ΔAIC 剖面",
+    "study_zh": "城市公园面积对冷岛效应强度的分段阈值回归",
+    "study_en": "Piecewise threshold of park area controlling urban park cooling intensity",
+    "script_name": "ex_032_urban_cooling_piecewise_threshold.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_032_urban_cooling_piecewise_threshold.png",
+    "spec": {
+      "xl": "log(Park area, ha)",
+      "yl": "Cooling ΔLST (°C)",
+      "tau": 2.35,
+      "zones": [
+        "Pocket",
+        "Threshold",
+        "Large"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "code": "033",
+    "palette_zh": "城林暮色",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A08",
+    "arch_slug": "alluvial_budget",
+    "arch_zh": "桑基通量分配与周转时间",
+    "study_zh": "城市森林拦截颗粒物与沉降去向桑基通量图",
+    "study_en": "Urban tree canopy PM2.5 interception, resuspension, and wash-off Sankey budget",
+    "script_name": "ex_033_urban_cooling_alluvial_budget.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_033_urban_cooling_alluvial_budget.png",
+    "spec": {
+      "src": [
+        "Traffic\n55%",
+        "Industry\n30%",
+        "Dust\n15%"
+      ],
+      "mid": [
+        "Conifer",
+        "Broadleaf",
+        "Shrub"
+      ],
+      "dst": [
+        "Wash-off",
+        "Soil trap",
+        "Resusp.",
+        "Stomata"
+      ],
+      "bar_yl": "Removal efficiency (%)"
+    }
+  },
+  {
+    "id": 34,
+    "code": "034",
+    "palette_zh": "绿廊消夏",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A09",
+    "arch_slug": "hovmoller_wave",
+    "arch_zh": "Hovmöller 时空演变与纬向均值",
+    "study_zh": "大都市热岛强度的夏季月份与纬度带演变图",
+    "study_en": "Monthly-latitudinal Hovmoller intensity map of metropolitan urban heat anomalies",
+    "script_name": "ex_034_urban_cooling_hovmoller_wave.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_034_urban_cooling_hovmoller_wave.png",
+    "spec": {
+      "cb_label": "UHII (°C)",
+      "z_xl": "Zonal mean UHII"
+    }
+  },
+  {
+    "id": 35,
+    "code": "035",
+    "palette_zh": "霜枫涧石",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A10",
+    "arch_slug": "eco_network_zp",
+    "arch_zh": "生态共现网络与 Zi-Pi 角色",
+    "study_zh": "城市公园绿地微气候指标相关性共现网络",
+    "study_en": "Urban microclimate and green-space form co-occurrence network with Zi-Pi roles",
+    "script_name": "ex_035_urban_cooling_eco_network_zp.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_035_urban_cooling_eco_network_zp.png",
+    "spec": {
+      "clusters": [
+        "Thermal",
+        "Canopy",
+        "Built",
+        "AirQ"
+      ],
+      "role_title": "Indicator Zi-Pi roles"
+    }
+  },
+  {
+    "id": 36,
+    "code": "036",
+    "palette_zh": "檐影青梧",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A11",
+    "arch_slug": "hysteresis_loop",
+    "arch_zh": "昼夜与季节滞回环",
+    "study_zh": "夏季白天城市广场气温与辐射的滞回环特征",
+    "study_en": "Diurnal air-temperature versus radiation hysteresis loops across urban canopy types",
+    "script_name": "ex_036_urban_cooling_hysteresis_loop.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_036_urban_cooling_hysteresis_loop.png",
+    "spec": {
+      "groups": [
+        "Asphalt",
+        "Grass",
+        "Street tree",
+        "Urban forest"
+      ],
+      "xl": "Solar rad. (W m$^{-2}$)",
+      "yl": "Air ΔT (°C)",
+      "area_yl": "Lag area (a.u.)"
+    }
+  },
+  {
+    "id": 37,
+    "code": "037",
+    "palette_zh": "霁雾清尘",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A12",
+    "arch_slug": "density_validation",
+    "arch_zh": "核密度 1:1 验证与 Bland-Altman",
+    "study_zh": "城市空气负离子预测模型的核密度验证图",
+    "study_en": "Density validation and residual check for modelled urban forest negative air ions",
+    "script_name": "ex_037_urban_cooling_density_validation.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_037_urban_cooling_density_validation.png",
+    "spec": {
+      "xl": "Observed NAI (10$^2$ cm$^{-3}$)",
+      "yl": "Predicted NAI (10$^2$ cm$^{-3}$)",
+      "diff_yl": "Pred - Obs"
+    }
+  },
+  {
+    "id": 38,
+    "code": "038",
+    "palette_zh": "露台松风",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A13",
+    "arch_slug": "depth_profile",
+    "arch_zh": "垂直剖面与分层储量占比",
+    "study_zh": "不同街道峡谷高宽比下 PM2.5 垂直浓度剖面",
+    "study_en": "Vertical PM2.5 concentration profiles across urban street canyon aspect ratios",
+    "script_name": "ex_038_urban_cooling_depth_profile.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_038_urban_cooling_depth_profile.png",
+    "spec": {
+      "groups": [
+        "Open",
+        "Low H/W",
+        "Mid H/W",
+        "Deep",
+        "Tree-lined"
+      ],
+      "xl": "PM$_{2.5}$ (μg m$^{-3}$)",
+      "yl": "Height AGL (m)",
+      "stack_cats": [
+        "0-5",
+        "5-15",
+        "15-30",
+        "30-50"
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "code": "039",
+    "palette_zh": "街角苔痕",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A14",
+    "arch_slug": "vpa_venn_hp",
+    "arch_zh": "方差分解韦恩图与层次分割",
+    "study_zh": "城市森林降温效益在形态微气候与背景间的分解",
+    "study_en": "Variation partitioning of urban cooling among park morphology, canopy, and urban matrix",
+    "script_name": "ex_039_urban_cooling_vpa_venn_hp.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_039_urban_cooling_vpa_venn_hp.png",
+    "spec": {
+      "sets": [
+        "Park\nform",
+        "Canopy\nLAI",
+        "Built\nmatrix"
+      ],
+      "preds": [
+        "Area",
+        "Shape",
+        "NDVI",
+        "Water",
+        "SVF",
+        "Imp%",
+        "Wind"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "code": "040",
+    "palette_zh": "晚晴林荫",
+    "theme_id": "theme_04_urban_cooling",
+    "theme_short": "urban_cooling",
+    "theme_zh": "城市森林降温与空气质量效应",
+    "theme_en": "Urban Forest Cooling & Air Quality",
+    "arch_id": "A15",
+    "arch_slug": "lorenz_equity",
+    "arch_zh": "洛伦兹公平曲线与分位梯度",
+    "study_zh": "不同城区居民享有绿地降温效益的洛伦兹曲线",
+    "study_en": "Lorenz equity curves of urban park cooling benefits across four city zones",
+    "script_name": "ex_040_urban_cooling_lorenz_equity.py",
+    "fig_rel": "examples/figures/theme_04_urban_cooling/ex_040_urban_cooling_lorenz_equity.png",
+    "spec": {
+      "groups": [
+        "Historic",
+        "Inner core",
+        "Suburban",
+        "Eco-town"
+      ],
+      "xl": "Cum. population share",
+      "yl": "Cum. cooling share",
+      "dec_yl": "Cooling (°C)"
+    }
+  },
+  {
+    "id": 41,
+    "code": "041",
+    "palette_zh": "麦浪晴空",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A16",
+    "arch_slug": "whittaker_rarefaction",
+    "arch_zh": "物种多度曲线与稀疏外推",
+    "study_zh": "农田施肥制度下氨氧化菌群多度与稀疏外推",
+    "study_en": "Rank-abundance and rarefaction curves of ammonia oxidizers under N fertilization",
+    "script_name": "ex_041_agro_nitrogen_whittaker_rarefaction.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_041_agro_nitrogen_whittaker_rarefaction.png",
+    "spec": {
+      "groups": [
+        "Control",
+        "Urea",
+        "CRU",
+        "UI+Urea",
+        "Biochar"
+      ],
+      "rar_xl": "Sampled sequences (k)",
+      "rar_yl": "AOA/AOB richness"
+    }
+  },
+  {
+    "id": 42,
+    "code": "042",
+    "palette_zh": "稻香秋垄",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A17",
+    "arch_slug": "upset_drivers",
+    "arch_zh": "UpSet 多因子组合与交互检验",
+    "study_zh": "缓释肥抑制剂与秸秆还田协同减排 UpSet 图",
+    "study_en": "UpSet matrix of combined agronomic practices reducing urea NH3 volatilization",
+    "script_name": "ex_042_agro_nitrogen_upset_drivers.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_042_agro_nitrogen_upset_drivers.png",
+    "spec": {
+      "factors": [
+        "NBPT",
+        "DCD",
+        "Deep app",
+        "Biochar"
+      ],
+      "bar_yl": "NH$_3$ reduction (%)",
+      "int_yl": "Total N loss"
+    }
+  },
+  {
+    "id": 43,
+    "code": "043",
+    "palette_zh": "垄亩春烟",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A18",
+    "arch_slug": "bifurcation_ews",
+    "arch_zh": "折叠分岔稳态与临界预警信号",
+    "study_zh": "长期过量施氮农田硝态氮淋失临界跃变与预警",
+    "study_en": "Tipping bifurcation and early-warning signals of nitrate leaching under N surplus",
+    "script_name": "ex_043_agro_nitrogen_bifurcation_ews.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_043_agro_nitrogen_bifurcation_ews.png",
+    "spec": {
+      "xl": "N surplus (kg ha$^{-1}$)",
+      "yl": "Retained soil N",
+      "ews_t": "Season index"
+    }
+  },
+  {
+    "id": 44,
+    "code": "044",
+    "palette_zh": "黍禾清露",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A19",
+    "arch_slug": "wavelet_spectrum",
+    "arch_zh": "连续小波功率谱与全局周期",
+    "study_zh": "华北旱作农田氨挥发通量的多尺度小波周期谱",
+    "study_en": "Wavelet power spectrum of continuous agroecosystem NH3 volatilization fluxes",
+    "script_name": "ex_044_agro_nitrogen_wavelet_spectrum.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_044_agro_nitrogen_wavelet_spectrum.png",
+    "spec": {
+      "t_xl": "Days after sowing (d)",
+      "p_yl": "Period (log$_2$ h)",
+      "g_xl": "Global power"
+    }
+  },
+  {
+    "id": 45,
+    "code": "045",
+    "palette_zh": "桑田暮雨",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A20",
+    "arch_slug": "dumbbell_shift",
+    "arch_zh": "配对哑铃变幅与速率分布",
+    "study_zh": "优化施氮前后十项活性氮排放与作物指标变化",
+    "study_en": "Dumbbell shifts in ten reactive-N loss and yield metrics after optimized N management",
+    "script_name": "ex_045_agro_nitrogen_dumbbell_shift.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_045_agro_nitrogen_dumbbell_shift.png",
+    "spec": {
+      "items": [
+        "NH3",
+        "N2O",
+        "NO",
+        "NO3-L",
+        "Runoff",
+        "NUE",
+        "PFP",
+        "Yield",
+        "N-up",
+        "SOC"
+      ],
+      "xl": "Normalized index",
+      "pair": [
+        "FP urea",
+        "Opt. N"
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "code": "046",
+    "palette_zh": "青苗浅水",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A21",
+    "arch_slug": "rsm_contour_slice",
+    "arch_zh": "双因子响应曲面与边际切片",
+    "study_zh": "土壤 pH 与含水量对尿素氨挥发损失的响应曲面",
+    "study_en": "Response surface of urea NH3 volatilization across soil pH and moisture content",
+    "script_name": "ex_046_agro_nitrogen_rsm_contour_slice.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_046_agro_nitrogen_rsm_contour_slice.png",
+    "spec": {
+      "xl": "Soil pH",
+      "yl": "WFPS (%)",
+      "cb_label": "NH$_3$ (% app. N)",
+      "slice_lab": [
+        "40%",
+        "60%",
+        "80%"
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "code": "047",
+    "palette_zh": "谷雨新晴",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A22",
+    "arch_slug": "stacked_turnover",
+    "arch_zh": "群落周转冲积堆叠与多样性",
+    "study_zh": "水稻生育期稻田根际氮转化功能菌群演替图",
+    "study_en": "Rhizosphere N-cycling guild succession across seven rice phenological stages",
+    "script_name": "ex_047_agro_nitrogen_stacked_turnover.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_047_agro_nitrogen_stacked_turnover.png",
+    "spec": {
+      "stages": [
+        "Trans",
+        "Till-E",
+        "Till-L",
+        "Joint",
+        "Head",
+        "Grain",
+        "Mat"
+      ],
+      "taxa": [
+        "amoA",
+        "nirK",
+        "nirS",
+        "nosZ",
+        "nifH"
+      ],
+      "div_yl": "Guild diversity"
+    }
+  },
+  {
+    "id": 48,
+    "code": "048",
+    "palette_zh": "秸影寒霜",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A23",
+    "arch_slug": "spatial_field_zonal",
+    "arch_zh": "区域格网异常场与纬向带状",
+    "study_zh": "主粮产区氨挥发减排潜力的区域格网异常场",
+    "study_en": "Regional anomaly field of cropland NH3 mitigation potential under deep placement",
+    "script_name": "ex_048_agro_nitrogen_spatial_field_zonal.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_048_agro_nitrogen_spatial_field_zonal.png",
+    "spec": {
+      "cb_label": "ΔNH$_3$ (kg N ha$^{-1}$)",
+      "z_xl": "Zonal reduction"
+    }
+  },
+  {
+    "id": 49,
+    "code": "049",
+    "palette_zh": "渠水澄碧",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A24",
+    "arch_slug": "allometric_sma",
+    "arch_zh": "异速生长标度与 SMA 斜率",
+    "study_zh": "谷物氮素吸收与地上部干物质异速标度关系",
+    "study_en": "Allometric scaling of crop N uptake versus aboveground biomass across five systems",
+    "script_name": "ex_049_agro_nitrogen_allometric_sma.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_049_agro_nitrogen_allometric_sma.png",
+    "spec": {
+      "groups": [
+        "Wheat",
+        "Rice",
+        "Maize",
+        "Soybean",
+        "Millet"
+      ],
+      "xl": "log$_{10}$(Biomass)",
+      "yl": "log$_{10}$(N uptake)"
+    }
+  },
+  {
+    "id": 50,
+    "code": "050",
+    "palette_zh": "丰年琥珀",
+    "theme_id": "theme_05_agro_nitrogen",
+    "theme_short": "agro_nitrogen",
+    "theme_zh": "农田氮循环与氨挥发减排",
+    "theme_en": "Agroecosystem N Cycling & NH3 Mitigation",
+    "arch_id": "A25",
+    "arch_slug": "circular_diel_overlap",
+    "arch_zh": "24 小时昼夜节律与生态位重叠",
+    "study_zh": "施尿素后农田氨挥发昼夜节律与温风重叠分析",
+    "study_en": "Circular 24-hour NH3 volatilization rhythm and temporal overlap with wind speed",
+    "script_name": "ex_050_agro_nitrogen_circular_diel_overlap.py",
+    "fig_rel": "examples/figures/theme_05_agro_nitrogen/ex_050_agro_nitrogen_circular_diel_overlap.png",
+    "spec": {
+      "guilds": [
+        "NH3 flux",
+        "Air Temp",
+        "Wind",
+        "Rad."
+      ],
+      "ov_pair": [
+        "NH3 flux",
+        "Air Temp"
+      ],
+      "yl": "Normalized density"
+    }
+  },
+  {
+    "id": 51,
+    "code": "051",
+    "palette_zh": "星轨青穹",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A01",
+    "arch_slug": "mantel_matrix",
+    "arch_zh": "Mantel 矩阵关联网络",
+    "study_zh": "叶绿素荧光与植被指数对环境变量 Mantel 关联",
+    "study_en": "Mantel network between satellite SIF/vegetation indices and climate anomalies",
+    "script_name": "ex_051_remote_sensing_sif_mantel_matrix.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_051_remote_sensing_sif_mantel_matrix.png",
+    "spec": {
+      "guilds": [
+        "SIF",
+        "NIRv",
+        "EVI"
+      ],
+      "vars": [
+        "PAR",
+        "VPD",
+        "LST",
+        "SM",
+        "Prcp",
+        "LAI",
+        "CO2"
+      ],
+      "bar_xl": "Partial Mantel r"
+    }
+  },
+  {
+    "id": 52,
+    "code": "052",
+    "palette_zh": "荧光暮紫",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A02",
+    "arch_slug": "meta_forest",
+    "arch_zh": "Meta 分析森林图与漏斗图",
+    "study_zh": "全球返青期提前趋势跨生态区 Meta 森林图",
+    "study_en": "Meta-analysis forest plot of spring leaf-out advance across global biomes",
+    "script_name": "ex_052_remote_sensing_sif_meta_forest.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_052_remote_sensing_sif_meta_forest.png",
+    "spec": {
+      "groups": [
+        "Tundra",
+        "Boreal",
+        "Temp-Dec",
+        "Temp-Con",
+        "Grassland",
+        "Savanna",
+        "Alpine",
+        "Shrub",
+        "Crop"
+      ],
+      "xl": "SOS shift (d decade$^{-1}$)"
+    }
+  },
+  {
+    "id": 53,
+    "code": "053",
+    "palette_zh": "红边秋色",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A03",
+    "arch_slug": "ternary_stoich",
+    "arch_zh": "三元化学计量相图",
+    "study_zh": "遥感红绿近红外波段反射率三元光谱特征",
+    "study_en": "Ternary RGB-NIR canopy reflectance signature across five land-cover classes",
+    "script_name": "ex_053_remote_sensing_sif_ternary_stoich.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_053_remote_sensing_sif_ternary_stoich.png",
+    "spec": {
+      "verts": [
+        "Red",
+        "Green",
+        "NIR"
+      ],
+      "groups": [
+        "Broadleaf",
+        "Conifer",
+        "Crop",
+        "Grass",
+        "Shrub"
+      ],
+      "ratio_yl": "NDVI proxy"
+    }
+  },
+  {
+    "id": 54,
+    "code": "054",
+    "palette_zh": "晴空冠影",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A04",
+    "arch_slug": "taylor_benchmark",
+    "arch_zh": "泰勒图与季节偏差评估",
+    "study_zh": "多颗卫星反演总初级生产力的泰勒精度评估",
+    "study_en": "Taylor diagram benchmarking five satellite GPP products against flux towers",
+    "script_name": "ex_054_remote_sensing_sif_taylor_benchmark.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_054_remote_sensing_sif_taylor_benchmark.png",
+    "spec": {
+      "models": [
+        "TROP-SIF",
+        "OCO2-SIF",
+        "MOD17",
+        "GLASS",
+        "VPM"
+      ],
+      "bias_yl": "GPP bias (g C m$^{-2}$ d$^{-1}$)"
+    }
+  },
+  {
+    "id": 55,
+    "code": "055",
+    "palette_zh": "云隙晨晖",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A05",
+    "arch_slug": "raincloud_diff",
+    "arch_zh": "云雨分布与均值差置信区间",
+    "study_zh": "五大生物群系春季 SIF 异常值的云雨分布",
+    "study_en": "Raincloud comparison of spring solar-induced fluorescence anomalies across biomes",
+    "script_name": "ex_055_remote_sensing_sif_raincloud_diff.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_055_remote_sensing_sif_raincloud_diff.png",
+    "spec": {
+      "groups": [
+        "Boreal",
+        "Temperate",
+        "Subtrop.",
+        "Tropical",
+        "Dryland"
+      ],
+      "xl": "SIF anomaly (z-score)",
+      "diff_xl": "Diff. vs Boreal"
+    }
+  },
+  {
+    "id": 56,
+    "code": "056",
+    "palette_zh": "极光苔影",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A06",
+    "arch_slug": "sem_path",
+    "arch_zh": "结构方程路径与总效应分解",
+    "study_zh": "气溶胶辐射与冠层结构驱动卫星 SIF 的路径图",
+    "study_en": "Path diagram linking solar geometry, LAI, stress, and satellite canopy SIF",
+    "script_name": "ex_056_remote_sensing_sif_sem_path.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_056_remote_sensing_sif_sem_path.png",
+    "spec": {
+      "nodes": [
+        "Solar\nPAR",
+        "Canopy\nLAI",
+        "Water\nSM",
+        "APAR\nchl",
+        "Canopy\nSIF"
+      ],
+      "r2": [
+        "-",
+        "0.46",
+        "0.39",
+        "0.74",
+        "0.85"
+      ],
+      "eff_yl": "Standardized effect"
+    }
+  },
+  {
+    "id": 57,
+    "code": "057",
+    "palette_zh": "凌霄光谱",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A07",
+    "arch_slug": "piecewise_threshold",
+    "arch_zh": "分段阈值回归与 ΔAIC 剖面",
+    "study_zh": "高温胁迫下植被 NIRv 对 LST 的分段阈值响应",
+    "study_en": "Segmented LST threshold governing drought-induced NIRv decline",
+    "script_name": "ex_057_remote_sensing_sif_piecewise_threshold.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_057_remote_sensing_sif_piecewise_threshold.png",
+    "spec": {
+      "xl": "Daytime LST (°C)",
+      "yl": "NIRv (scaled)",
+      "tau": 29.5,
+      "zones": [
+        "Optimal",
+        "Tipping",
+        "Stressed"
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "code": "058",
+    "palette_zh": "霜叶返照",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A08",
+    "arch_slug": "alluvial_budget",
+    "arch_zh": "桑基通量分配与周转时间",
+    "study_zh": "遥感卫星入射光合辐射吸收与去向桑基图",
+    "study_en": "Satellite-estimated APAR partitioning across fluorescence, heat, and photochemistry",
+    "script_name": "ex_058_remote_sensing_sif_alluvial_budget.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_058_remote_sensing_sif_alluvial_budget.png",
+    "spec": {
+      "src": [
+        "Direct\n65%",
+        "Diffuse\n30%",
+        "Refl.\n5%"
+      ],
+      "mid": [
+        "Canopy",
+        "Soil bg",
+        "Shadow"
+      ],
+      "dst": [
+        "Photo.",
+        "NPQ",
+        "SIF",
+        "Loss"
+      ],
+      "bar_yl": "Quantum yield (%)"
+    }
+  },
+  {
+    "id": 59,
+    "code": "059",
+    "palette_zh": "苍穹物候",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A09",
+    "arch_slug": "hovmoller_wave",
+    "arch_zh": "Hovmöller 时空演变与纬向均值",
+    "study_zh": "北半球植被绿度季节波的纬向 Hovmöller 图",
+    "study_en": "Hovmoller space-time wave of Northern Hemisphere vegetation greenness (NDVI)",
+    "script_name": "ex_059_remote_sensing_sif_hovmoller_wave.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_059_remote_sensing_sif_hovmoller_wave.png",
+    "spec": {
+      "cb_label": "NDVI anomaly",
+      "z_xl": "Zonal greening"
+    }
+  },
+  {
+    "id": 60,
+    "code": "060",
+    "palette_zh": "晓雾林冠",
+    "theme_id": "theme_06_remote_sensing_sif",
+    "theme_short": "remote_sensing_sif",
+    "theme_zh": "植被遥感、叶绿素荧光与物候",
+    "theme_en": "Remote Sensing, SIF & Phenology",
+    "arch_id": "A10",
+    "arch_slug": "eco_network_zp",
+    "arch_zh": "生态共现网络与 Zi-Pi 角色",
+    "study_zh": "多波段植被指数与物候参数共现网络特征",
+    "study_en": "Multi-spectral index and phenology metric co-occurrence network with Zi-Pi roles",
+    "script_name": "ex_060_remote_sensing_sif_eco_network_zp.py",
+    "fig_rel": "examples/figures/theme_06_remote_sensing_sif/ex_060_remote_sensing_sif_eco_network_zp.png",
+    "spec": {
+      "clusters": [
+        "Green",
+        "Struct",
+        "Water",
+        "Pheno"
+      ],
+      "role_title": "Metric Zi-Pi roles"
+    }
+  },
+  {
+    "id": 61,
+    "code": "061",
+    "palette_zh": "晴川杏雨",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A11",
+    "arch_slug": "hysteresis_loop",
+    "arch_zh": "昼夜与季节滞回环",
+    "study_zh": "群落光合速率与叶水势在水分梯度下的滞回环",
+    "study_en": "Diurnal photosynthesis versus leaf water potential hysteresis loops by habit",
+    "script_name": "ex_061_biodiversity_traits_hysteresis_loop.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_061_biodiversity_traits_hysteresis_loop.png",
+    "spec": {
+      "groups": [
+        "Herb",
+        "Shrub",
+        "Decid.",
+        "Evergreen"
+      ],
+      "xl": "Leaf Ψ (MPa)",
+      "yl": "Assimilation (a.u.)",
+      "area_yl": "Hydraulic lag"
+    }
+  },
+  {
+    "id": 62,
+    "code": "062",
+    "palette_zh": "芳甸兰芷",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A12",
+    "arch_slug": "density_validation",
+    "arch_zh": "核密度 1:1 验证与 Bland-Altman",
+    "study_zh": "激光雷达估算森林生物量与样地实测密度验证",
+    "study_en": "Density 1:1 validation of LiDAR-derived biomass against forest inventory plots",
+    "script_name": "ex_062_biodiversity_traits_density_validation.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_062_biodiversity_traits_density_validation.png",
+    "spec": {
+      "xl": "Plot biomass (Mg ha$^{-1}$)",
+      "yl": "LiDAR est. (Mg ha$^{-1}$)",
+      "diff_yl": "Est - Obs (Mg ha$^{-1}$)"
+    }
+  },
+  {
+    "id": 63,
+    "code": "063",
+    "palette_zh": "乔木春深",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A13",
+    "arch_slug": "depth_profile",
+    "arch_zh": "垂直剖面与分层储量占比",
+    "study_zh": "山地森林群落叶氮与根氮垂直分层剖面特征",
+    "study_en": "Vertical canopy and root trait stratification across five mountain forest belts",
+    "script_name": "ex_063_biodiversity_traits_depth_profile.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_063_biodiversity_traits_depth_profile.png",
+    "spec": {
+      "groups": [
+        "Valley",
+        "Foothill",
+        "Montane",
+        "Subalp",
+        "Treeline"
+      ],
+      "xl": "Leaf N (mg g$^{-1}$)",
+      "yl": "Canopy depth (%)",
+      "stack_cats": [
+        "Top",
+        "Upper",
+        "Mid",
+        "Lower"
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "code": "064",
+    "palette_zh": "藤萝暮紫",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A14",
+    "arch_slug": "vpa_venn_hp",
+    "arch_zh": "方差分解韦恩图与层次分割",
+    "study_zh": "气候历史生境异质性与土壤解释物种周转分解",
+    "study_en": "Variation partitioning of beta-diversity turnover among climate, topography, and soil",
+    "script_name": "ex_064_biodiversity_traits_vpa_venn_hp.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_064_biodiversity_traits_vpa_venn_hp.png",
+    "spec": {
+      "sets": [
+        "Climate",
+        "Topo.\nheterog.",
+        "Soil\nfert."
+      ],
+      "preds": [
+        "MAT",
+        "MAP",
+        "Elev",
+        "Slope",
+        "pH",
+        "SOC",
+        "TN"
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "code": "065",
+    "palette_zh": "溪山花影",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A15",
+    "arch_slug": "lorenz_equity",
+    "arch_zh": "洛伦兹公平曲线与分位梯度",
+    "study_zh": "不同保护级别区域功能多样性分布洛伦兹曲线",
+    "study_en": "Lorenz distribution curves of functional trait diversity across protection tiers",
+    "script_name": "ex_065_biodiversity_traits_lorenz_equity.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_065_biodiversity_traits_lorenz_equity.png",
+    "spec": {
+      "groups": [
+        "National Pk",
+        "Reserve",
+        "Park",
+        "Unprot."
+      ],
+      "xl": "Cum. grid share",
+      "yl": "Cum. FD share",
+      "dec_yl": "FD index"
+    }
+  },
+  {
+    "id": 66,
+    "code": "066",
+    "palette_zh": "高山杜鹃",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A16",
+    "arch_slug": "whittaker_rarefaction",
+    "arch_zh": "物种多度曲线与稀疏外推",
+    "study_zh": "五类森林生境木本植物多度排序与稀疏外推",
+    "study_en": "Whittaker rank-abundance and rarefaction-extrapolation curves across five forest types",
+    "script_name": "ex_066_biodiversity_traits_whittaker_rarefaction.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_066_biodiversity_traits_whittaker_rarefaction.png",
+    "spec": {
+      "groups": [
+        "Tropical",
+        "Subtrop.",
+        "Temp-Dec",
+        "Boreal",
+        "Alpine"
+      ],
+      "rar_xl": "Sampled stems (n)",
+      "rar_yl": "Species richness"
+    }
+  },
+  {
+    "id": 67,
+    "code": "067",
+    "palette_zh": "蕨影幽谷",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A17",
+    "arch_slug": "upset_drivers",
+    "arch_zh": "UpSet 多因子组合与交互检验",
+    "study_zh": "生境破碎化与外来入侵叠加效应 UpSet 分析",
+    "study_en": "UpSet combinations of fragmentation, invasion, fire, and logging on species loss",
+    "script_name": "ex_067_biodiversity_traits_upset_drivers.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_067_biodiversity_traits_upset_drivers.png",
+    "spec": {
+      "factors": [
+        "Frag.",
+        "Invasion",
+        "Fire",
+        "Logging"
+      ],
+      "bar_yl": "Species lost (sp.)",
+      "int_yl": "Richness index"
+    }
+  },
+  {
+    "id": 68,
+    "code": "068",
+    "palette_zh": "栎林秋实",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A18",
+    "arch_slug": "bifurcation_ews",
+    "arch_zh": "折叠分岔稳态与临界预警信号",
+    "study_zh": "授粉网络退化导致植物群落崩溃的分岔与预警",
+    "study_en": "Pollination network tipping point and early-warning signals under species loss",
+    "script_name": "ex_068_biodiversity_traits_bifurcation_ews.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_068_biodiversity_traits_bifurcation_ews.png",
+    "spec": {
+      "xl": "Habitat loss fraction",
+      "yl": "Network persistence",
+      "ews_t": "Perturbation step"
+    }
+  },
+  {
+    "id": 69,
+    "code": "069",
+    "palette_zh": "草木清晖",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A19",
+    "arch_slug": "wavelet_spectrum",
+    "arch_zh": "连续小波功率谱与全局周期",
+    "study_zh": "百年树轮宽度反映的森林生长波动小波周期谱",
+    "study_en": "Wavelet power spectrum of century-long dendrochronology ring-width anomalies",
+    "script_name": "ex_069_biodiversity_traits_wavelet_spectrum.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_069_biodiversity_traits_wavelet_spectrum.png",
+    "spec": {
+      "t_xl": "Calendar year",
+      "p_yl": "Period (log$_2$ yr)",
+      "g_xl": "Global power"
+    }
+  },
+  {
+    "id": 70,
+    "code": "070",
+    "palette_zh": "群芳敛翠",
+    "theme_id": "theme_07_biodiversity_traits",
+    "theme_short": "biodiversity_traits",
+    "theme_zh": "生物多样性、群落构建与功能性状",
+    "theme_en": "Biodiversity, Assembly & Leaf Traits",
+    "arch_id": "A20",
+    "arch_slug": "dumbbell_shift",
+    "arch_zh": "配对哑铃变幅与速率分布",
+    "study_zh": "二十年来山地十种优势植物海拔迁移哑铃图",
+    "study_en": "Paired dumbbell elevational shifts of ten montane plant species over two decades",
+    "script_name": "ex_070_biodiversity_traits_dumbbell_shift.py",
+    "fig_rel": "examples/figures/theme_07_biodiversity_traits/ex_070_biodiversity_traits_dumbbell_shift.png",
+    "spec": {
+      "items": [
+        "Abies",
+        "Picea",
+        "Betula",
+        "Rhodod.",
+        "Acer",
+        "Quercus",
+        "Fagus",
+        "Carex",
+        "Festuca",
+        "Kobresia"
+      ],
+      "xl": "Elevation (m a.s.l.)",
+      "pair": [
+        "2004",
+        "2024"
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "code": "071",
+    "palette_zh": "沧海微澜",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A21",
+    "arch_slug": "rsm_contour_slice",
+    "arch_zh": "双因子响应曲面与边际切片",
+    "study_zh": "表层海温与磷酸盐对浮游植物生长的响应曲面",
+    "study_en": "Response surface of phytoplankton growth rate across SST and phosphate concentration",
+    "script_name": "ex_071_aquatic_plankton_rsm_contour_slice.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_071_aquatic_plankton_rsm_contour_slice.png",
+    "spec": {
+      "xl": "SST (°C)",
+      "yl": "PO$_4$ (μmol L$^{-1}$)",
+      "cb_label": "Growth μ (d$^{-1}$)",
+      "slice_lab": [
+        "0.1",
+        "0.5",
+        "1.2"
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "code": "072",
+    "palette_zh": "浅湾硅藻",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A22",
+    "arch_slug": "stacked_turnover",
+    "arch_zh": "群落周转冲积堆叠与多样性",
+    "study_zh": "春夏水华期硅藻甲藻蓝藻群落演替冲积堆叠",
+    "study_en": "Stacked phytoplankton community turnover across seven spring-summer bloom stages",
+    "script_name": "ex_072_aquatic_plankton_stacked_turnover.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_072_aquatic_plankton_stacked_turnover.png",
+    "spec": {
+      "stages": [
+        "Pre",
+        "Init",
+        "Early",
+        "Peak",
+        "Shift",
+        "Late",
+        "Post"
+      ],
+      "taxa": [
+        "Diatom",
+        "Dino",
+        "Cyano",
+        "Chloro",
+        "Pico"
+      ],
+      "div_yl": "Plankton diversity"
+    }
+  },
+  {
+    "id": 73,
+    "code": "073",
+    "palette_zh": "碧海潮音",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A23",
+    "arch_slug": "spatial_field_zonal",
+    "arch_zh": "区域格网异常场与纬向带状",
+    "study_zh": "近海叶绿素 a 异常浓度空间格网场与纬向带",
+    "study_en": "Regional sea-surface chlorophyll-a anomaly field and latitudinal zonal profile",
+    "script_name": "ex_073_aquatic_plankton_spatial_field_zonal.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_073_aquatic_plankton_spatial_field_zonal.png",
+    "spec": {
+      "cb_label": "Chl-a anomaly (μg L$^{-1}$)",
+      "z_xl": "Zonal Chl-a"
+    }
+  },
+  {
+    "id": 74,
+    "code": "074",
+    "palette_zh": "珊瑚暮影",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A24",
+    "arch_slug": "allometric_sma",
+    "arch_zh": "异速生长标度与 SMA 斜率",
+    "study_zh": "浮游植物粒径与细胞代谢率异速生长标度图",
+    "study_en": "Allometric scaling of metabolic rate versus cell volume across five plankton clades",
+    "script_name": "ex_074_aquatic_plankton_allometric_sma.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_074_aquatic_plankton_allometric_sma.png",
+    "spec": {
+      "groups": [
+        "Diatom",
+        "Dinoflag.",
+        "Cyanobac.",
+        "Haptoph.",
+        "Picoeuk."
+      ],
+      "xl": "log$_{10}$(Biovolume)",
+      "yl": "log$_{10}$(Metabolism)"
+    }
+  },
+  {
+    "id": 75,
+    "code": "075",
+    "palette_zh": "寒流涌翠",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A25",
+    "arch_slug": "circular_diel_overlap",
+    "arch_zh": "24 小时昼夜节律与生态位重叠",
+    "study_zh": "湖泊浮游动物昼夜垂直迁移节律与重叠度图",
+    "study_en": "Circular 24-hour diel vertical migration rhythm and overlap of zooplankton guilds",
+    "script_name": "ex_075_aquatic_plankton_circular_diel_overlap.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_075_aquatic_plankton_circular_diel_overlap.png",
+    "spec": {
+      "guilds": [
+        "Daphnia",
+        "Copepod",
+        "Rotifer",
+        "Chaoborus"
+      ],
+      "ov_pair": [
+        "Daphnia",
+        "Copepod"
+      ],
+      "yl": "Activity density"
+    }
+  },
+  {
+    "id": 76,
+    "code": "076",
+    "palette_zh": "澄湖秋月",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A01",
+    "arch_slug": "mantel_matrix",
+    "arch_zh": "Mantel 矩阵关联网络",
+    "study_zh": "浮游生物功能类群与水体理化因子 Mantel 关联",
+    "study_en": "Mantel associations between plankton guilds and pelagic water-mass properties",
+    "script_name": "ex_076_aquatic_plankton_mantel_matrix.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_076_aquatic_plankton_mantel_matrix.png",
+    "spec": {
+      "guilds": [
+        "Diatom",
+        "Dino",
+        "Cyano"
+      ],
+      "vars": [
+        "SST",
+        "Sal",
+        "DO",
+        "NO3",
+        "PO4",
+        "Si",
+        "PAR"
+      ],
+      "bar_xl": "Partial Mantel r"
+    }
+  },
+  {
+    "id": 77,
+    "code": "077",
+    "palette_zh": "蓝湾晨雾",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A02",
+    "arch_slug": "meta_forest",
+    "arch_zh": "Meta 分析森林图与漏斗图",
+    "study_zh": "增温与酸化对钙化浮游生物影响的 Meta 森林图",
+    "study_en": "Meta-analysis forest plot of ocean warming and acidification on calcifying plankton",
+    "script_name": "ex_077_aquatic_plankton_meta_forest.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_077_aquatic_plankton_meta_forest.png",
+    "spec": {
+      "groups": [
+        "Coccolith",
+        "Foramin.",
+        "Pteropod",
+        "Diatom",
+        "Dinoflag.",
+        "Cyano",
+        "Estuarine",
+        "Coastal",
+        "Open sea"
+      ],
+      "xl": "Effect size (lnRR)"
+    }
+  },
+  {
+    "id": 78,
+    "code": "078",
+    "palette_zh": "月白汐蓝",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A03",
+    "arch_slug": "ternary_stoich",
+    "arch_zh": "三元化学计量相图",
+    "study_zh": "水体颗粒有机物氮磷硅三元 Redfield 偏离图",
+    "study_en": "Ternary N-P-Si stoichiometry of marine particulate matter across water masses",
+    "script_name": "ex_078_aquatic_plankton_ternary_stoich.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_078_aquatic_plankton_ternary_stoich.png",
+    "spec": {
+      "verts": [
+        "N (scaled)",
+        "P (scaled)",
+        "Si (scaled)"
+      ],
+      "groups": [
+        "Upwelling",
+        "Shelf",
+        "Estuary",
+        "Gyre",
+        "Deep"
+      ],
+      "ratio_yl": "log(N:P ratio)"
+    }
+  },
+  {
+    "id": 79,
+    "code": "079",
+    "palette_zh": "渊海幽光",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A04",
+    "arch_slug": "taylor_benchmark",
+    "arch_zh": "泰勒图与季节偏差评估",
+    "study_zh": "五套海洋生态模型模拟表层叶绿素泰勒评估",
+    "study_en": "Taylor benchmark of five biogeochemical models for surface ocean chlorophyll",
+    "script_name": "ex_079_aquatic_plankton_taylor_benchmark.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_079_aquatic_plankton_taylor_benchmark.png",
+    "spec": {
+      "models": [
+        "PISCES",
+        "MEDUSA",
+        "BFM",
+        "CoSiNE",
+        "ERSEM"
+      ],
+      "bias_yl": "Chl-a bias (μg L$^{-1}$)"
+    }
+  },
+  {
+    "id": 80,
+    "code": "080",
+    "palette_zh": "渔舟唱晚",
+    "theme_id": "theme_08_aquatic_plankton",
+    "theme_short": "aquatic_plankton",
+    "theme_zh": "海洋与淡水浮游生态及营养盐循环",
+    "theme_en": "Marine & Freshwater Plankton Ecology",
+    "arch_id": "A05",
+    "arch_slug": "raincloud_diff",
+    "arch_zh": "云雨分布与均值差置信区间",
+    "study_zh": "不同营养状态湖泊表层 Chl-a 浓度的云雨分布",
+    "study_en": "Raincloud distributions of lake surface chlorophyll-a across trophic states",
+    "script_name": "ex_080_aquatic_plankton_raincloud_diff.py",
+    "fig_rel": "examples/figures/theme_08_aquatic_plankton/ex_080_aquatic_plankton_raincloud_diff.png",
+    "spec": {
+      "groups": [
+        "Ultra-ol.",
+        "Oligo.",
+        "Meso.",
+        "Eutr.",
+        "Hyper-e."
+      ],
+      "xl": "Chl-a (μg L$^{-1}$)",
+      "diff_xl": "Diff. vs Ultra"
+    }
+  },
+  {
+    "id": 81,
+    "code": "081",
+    "palette_zh": "敕勒苍茫",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A06",
+    "arch_slug": "sem_path",
+    "arch_zh": "结构方程路径与总效应分解",
+    "study_zh": "降水脉动生物结皮与入渗驱动荒漠生产力的路径",
+    "study_en": "SEM path diagram of rainfall, biocrust cover, infiltration, and dryland productivity",
+    "script_name": "ex_081_dryland_ecohydrology_sem_path.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_081_dryland_ecohydrology_sem_path.png",
+    "spec": {
+      "nodes": [
+        "Rain\nPulse",
+        "Biocrust\nCover",
+        "Water\nInfiltr.",
+        "Soil\nMoisture",
+        "Dryland\nANPP"
+      ],
+      "r2": [
+        "-",
+        "0.44",
+        "0.61",
+        "0.69",
+        "0.78"
+      ],
+      "eff_yl": "Standardized effect"
+    }
+  },
+  {
+    "id": 82,
+    "code": "082",
+    "palette_zh": "沙洲胡杨",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A07",
+    "arch_slug": "piecewise_threshold",
+    "arch_zh": "分段阈值回归与 ΔAIC 剖面",
+    "study_zh": "年降水量对干旱区灌草格局逆转的分段阈值回归",
+    "study_en": "Precipitation threshold driving woody-grass encroachment in dryland rangelands",
+    "script_name": "ex_082_dryland_ecohydrology_piecewise_threshold.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_082_dryland_ecohydrology_piecewise_threshold.png",
+    "spec": {
+      "xl": "MAP (mm yr$^{-1}$)",
+      "yl": "Woody cover (%)",
+      "tau": 265.0,
+      "zones": [
+        "Desert",
+        "Transition",
+        "Steppe"
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "code": "083",
+    "palette_zh": "戈壁晨霜",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A08",
+    "arch_slug": "alluvial_budget",
+    "arch_zh": "桑基通量分配与周转时间",
+    "study_zh": "干旱流域降水在蒸散入渗与径流中的桑基分配",
+    "study_en": "Ecohydrological water-balance Sankey partitioning in a semi-arid watershed",
+    "script_name": "ex_083_dryland_ecohydrology_alluvial_budget.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_083_dryland_ecohydrology_alluvial_budget.png",
+    "spec": {
+      "src": [
+        "Rain\n78%",
+        "Snowmelt\n22%",
+        "Run-on\n0%"
+      ],
+      "mid": [
+        "Canopy",
+        "Biocrust",
+        "Bare soil"
+      ],
+      "dst": [
+        "Transp.",
+        "Evap.",
+        "Recharge",
+        "Runoff"
+      ],
+      "bar_yl": "Share of MAP (%)"
+    }
+  },
+  {
+    "id": 84,
+    "code": "084",
+    "palette_zh": "荒原结皮",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A09",
+    "arch_slug": "hovmoller_wave",
+    "arch_zh": "Hovmöller 时空演变与纬向均值",
+    "study_zh": "干旱区土壤水分亏缺指数时空 Hovmöller 演变",
+    "study_en": "Seasonal-latitudinal Hovmoller map of dryland root-zone soil moisture deficit",
+    "script_name": "ex_084_dryland_ecohydrology_hovmoller_wave.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_084_dryland_ecohydrology_hovmoller_wave.png",
+    "spec": {
+      "cb_label": "SWD anomaly",
+      "z_xl": "Zonal deficit"
+    }
+  },
+  {
+    "id": 85,
+    "code": "085",
+    "palette_zh": "瀚海绿洲",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A10",
+    "arch_slug": "eco_network_zp",
+    "arch_zh": "生态共现网络与 Zi-Pi 角色",
+    "study_zh": "荒漠灌丛肥岛植物与土壤微生物共现网络",
+    "study_en": "Shrub fertile-island soil microbial co-occurrence network with Zi-Pi roles",
+    "script_name": "ex_085_dryland_ecohydrology_eco_network_zp.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_085_dryland_ecohydrology_eco_network_zp.png",
+    "spec": {
+      "clusters": [
+        "Crust",
+        "Rhizo",
+        "Bulk",
+        "Arid"
+      ],
+      "role_title": "ASV Zi-Pi roles"
+    }
+  },
+  {
+    "id": 86,
+    "code": "086",
+    "palette_zh": "砾漠斜阳",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A11",
+    "arch_slug": "hysteresis_loop",
+    "arch_zh": "昼夜与季节滞回环",
+    "study_zh": "降水脉冲后旱地土壤呼吸与含水量滞回环",
+    "study_en": "Birch-effect soil respiration versus soil moisture hysteresis across pulse sizes",
+    "script_name": "ex_086_dryland_ecohydrology_hysteresis_loop.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_086_dryland_ecohydrology_hysteresis_loop.png",
+    "spec": {
+      "groups": [
+        "5 mm",
+        "12 mm",
+        "25 mm",
+        "40 mm"
+      ],
+      "xl": "Soil water (%)",
+      "yl": "Rs (μmol m$^{-2}$ s$^{-1}$)",
+      "area_yl": "Pulse area"
+    }
+  },
+  {
+    "id": 87,
+    "code": "087",
+    "palette_zh": "驼铃暮沙",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A12",
+    "arch_slug": "density_validation",
+    "arch_zh": "核密度 1:1 验证与 Bland-Altman",
+    "study_zh": "生态水文模型估算干旱草原蒸散量的密度验证",
+    "study_en": "Density 1:1 validation of ecohydrological evapotranspiration estimates in drylands",
+    "script_name": "ex_087_dryland_ecohydrology_density_validation.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_087_dryland_ecohydrology_density_validation.png",
+    "spec": {
+      "xl": "Observed ET (mm d$^{-1}$)",
+      "yl": "Simulated ET (mm d$^{-1}$)",
+      "diff_yl": "Sim - Obs (mm d$^{-1}$)"
+    }
+  },
+  {
+    "id": 88,
+    "code": "088",
+    "palette_zh": "草甸秋风",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A13",
+    "arch_slug": "depth_profile",
+    "arch_zh": "垂直剖面与分层储量占比",
+    "study_zh": "沙地固沙灌木林不同恢复年限土壤水分剖面",
+    "study_en": "Vertical soil water content profiles across sand-fixing shrubland stand ages",
+    "script_name": "ex_088_dryland_ecohydrology_depth_profile.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_088_dryland_ecohydrology_depth_profile.png",
+    "spec": {
+      "groups": [
+        "Mobile",
+        "5 yr",
+        "12 yr",
+        "22 yr",
+        "35 yr"
+      ],
+      "xl": "SWC (%)",
+      "yl": "Soil depth (cm)",
+      "stack_cats": [
+        "0-20",
+        "20-60",
+        "60-120",
+        "120-200"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "code": "089",
+    "palette_zh": "柠条烟雨",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A14",
+    "arch_slug": "vpa_venn_hp",
+    "arch_zh": "方差分解韦恩图与层次分割",
+    "study_zh": "气候放牧与生物结皮对草地碳库贡献的方差分解",
+    "study_en": "Variation partitioning of dryland SOC stocks among climate, grazing, and biocrust",
+    "script_name": "ex_089_dryland_ecohydrology_vpa_venn_hp.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_089_dryland_ecohydrology_vpa_venn_hp.png",
+    "spec": {
+      "sets": [
+        "Climate",
+        "Grazing\npress.",
+        "Biocrust\n& root"
+      ],
+      "preds": [
+        "MAP",
+        "AI",
+        "SR",
+        "G-dur",
+        "Crust",
+        "Root",
+        "Clay"
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "code": "090",
+    "palette_zh": "陇原晴雪",
+    "theme_id": "theme_09_dryland_ecohydrology",
+    "theme_short": "dryland_ecohydrology",
+    "theme_zh": "干旱草地、荒漠恢复与水碳耦合",
+    "theme_en": "Dryland Restoration & Ecohydrology",
+    "arch_id": "A15",
+    "arch_slug": "lorenz_equity",
+    "arch_zh": "洛伦兹公平曲线与分位梯度",
+    "study_zh": "不同放牧强度下草原植被生物量分配洛伦兹曲线",
+    "study_en": "Lorenz equity curves of herbaceous biomass distribution across grazing regimes",
+    "script_name": "ex_090_dryland_ecohydrology_lorenz_equity.py",
+    "fig_rel": "examples/figures/theme_09_dryland_ecohydrology/ex_090_dryland_ecohydrology_lorenz_equity.png",
+    "spec": {
+      "groups": [
+        "Fenced",
+        "Light",
+        "Moderate",
+        "Heavy"
+      ],
+      "xl": "Cum. quadrat share",
+      "yl": "Cum. biomass share",
+      "dec_yl": "ANPP (g m$^{-2}$)"
+    }
+  },
+  {
+    "id": 91,
+    "code": "091",
+    "palette_zh": "冰川暖流",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A16",
+    "arch_slug": "whittaker_rarefaction",
+    "arch_zh": "物种多度曲线与稀疏外推",
+    "study_zh": "全球变化控制实验群落物种多度与稀疏外推",
+    "study_en": "Rank-abundance and rarefaction shifts under simulated global change treatments",
+    "script_name": "ex_091_global_change_meta_whittaker_rarefaction.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_091_global_change_meta_whittaker_rarefaction.png",
+    "spec": {
+      "groups": [
+        "Control",
+        "eCO2",
+        "Warming",
+        "Drought",
+        "N add"
+      ],
+      "rar_xl": "Sampled plots (n)",
+      "rar_yl": "Species richness"
+    }
+  },
+  {
+    "id": 92,
+    "code": "092",
+    "palette_zh": "寒原春早",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A17",
+    "arch_slug": "upset_drivers",
+    "arch_zh": "UpSet 多因子组合与交互检验",
+    "study_zh": "增温高 CO2 干旱加氮四因子组合效应 UpSet 图",
+    "study_en": "UpSet matrix of factorial global change drivers affecting ecosystem carbon gain",
+    "script_name": "ex_092_global_change_meta_upset_drivers.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_092_global_change_meta_upset_drivers.png",
+    "spec": {
+      "factors": [
+        "eCO2",
+        "Warming",
+        "Drought",
+        "N add"
+      ],
+      "bar_yl": "GPP change (%)",
+      "int_yl": "Net C balance"
+    }
+  },
+  {
+    "id": 93,
+    "code": "093",
+    "palette_zh": "碳汇风云",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A18",
+    "arch_slug": "bifurcation_ews",
+    "arch_zh": "折叠分岔稳态与临界预警信号",
+    "study_zh": "极端干旱叠加反复增温下草地碳汇跃变与预警",
+    "study_en": "Fold bifurcation and early-warning signals of grassland sink-to-source transition",
+    "script_name": "ex_093_global_change_meta_bifurcation_ews.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_093_global_change_meta_bifurcation_ews.png",
+    "spec": {
+      "xl": "Compound stress index",
+      "yl": "Ecosystem NEP",
+      "ews_t": "Experiment year"
+    }
+  },
+  {
+    "id": 94,
+    "code": "094",
+    "palette_zh": "旱涝同源",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A19",
+    "arch_slug": "wavelet_spectrum",
+    "arch_zh": "连续小波功率谱与全局周期",
+    "study_zh": "长期气候变暖下陆地碳汇波动的小波周期谱",
+    "study_en": "Multi-decadal wavelet power spectrum of global terrestrial net carbon sink",
+    "script_name": "ex_094_global_change_meta_wavelet_spectrum.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_094_global_change_meta_wavelet_spectrum.png",
+    "spec": {
+      "t_xl": "Year (1980-2024)",
+      "p_yl": "Period (log$_2$ yr)",
+      "g_xl": "Global power"
+    }
+  },
+  {
+    "id": 95,
+    "code": "095",
+    "palette_zh": "苔原暖雪",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A20",
+    "arch_slug": "dumbbell_shift",
+    "arch_zh": "配对哑铃变幅与速率分布",
+    "study_zh": "多因子增温实验前后十项生态过程响应哑铃图",
+    "study_en": "Paired dumbbell shifts in ten ecosystem processes before and after warming",
+    "script_name": "ex_095_global_change_meta_dumbbell_shift.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_095_global_change_meta_dumbbell_shift.png",
+    "spec": {
+      "items": [
+        "GPP",
+        "NPP",
+        "ANPP",
+        "BNPP",
+        "Rs",
+        "NEE",
+        "SOC",
+        "MBC",
+        "Nmin",
+        "WUE"
+      ],
+      "xl": "Standardized index",
+      "pair": [
+        "Ambient",
+        "Warmed"
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "code": "096",
+    "palette_zh": "季风变奏",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A21",
+    "arch_slug": "rsm_contour_slice",
+    "arch_zh": "双因子响应曲面与边际切片",
+    "study_zh": "高浓度 CO2 与增温双因子影响 NPP 的响应曲面",
+    "study_en": "Response surface of ecosystem NPP across elevated CO2 and warming gradients",
+    "script_name": "ex_096_global_change_meta_rsm_contour_slice.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_096_global_change_meta_rsm_contour_slice.png",
+    "spec": {
+      "xl": "eCO$_2$ (+ppm)",
+      "yl": "Warming (+°C)",
+      "cb_label": "NPP change (%)",
+      "slice_lab": [
+        "+0°C",
+        "+2°C",
+        "+4°C"
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "code": "097",
+    "palette_zh": "苍山冷暖",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A22",
+    "arch_slug": "stacked_turnover",
+    "arch_zh": "群落周转冲积堆叠与多样性",
+    "study_zh": "十年控制实验期间植物功能群相对丰度演替",
+    "study_en": "Stacked plant functional-type turnover over ten years of global change manipulation",
+    "script_name": "ex_097_global_change_meta_stacked_turnover.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_097_global_change_meta_stacked_turnover.png",
+    "spec": {
+      "stages": [
+        "Y0",
+        "Y1",
+        "Y2",
+        "Y4",
+        "Y6",
+        "Y8",
+        "Y10"
+      ],
+      "taxa": [
+        "C3 grass",
+        "C4 grass",
+        "Forb",
+        "Legume",
+        "Shrub"
+      ],
+      "div_yl": "Community index"
+    }
+  },
+  {
+    "id": 98,
+    "code": "098",
+    "palette_zh": "紫苏秋梨",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A23",
+    "arch_slug": "spatial_field_zonal",
+    "arch_zh": "区域格网异常场与纬向带状",
+    "study_zh": "全球变化多因子实验下土壤碳变化空间异常场",
+    "study_en": "Regional anomaly field of warming-induced soil carbon change and field sites",
+    "script_name": "ex_098_global_change_meta_spatial_field_zonal.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_098_global_change_meta_spatial_field_zonal.png",
+    "spec": {
+      "cb_label": "ΔSOC (Mg C ha$^{-1}$)",
+      "z_xl": "Zonal ΔSOC"
+    }
+  },
+  {
+    "id": 99,
+    "code": "099",
+    "palette_zh": "极地暮晖",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A24",
+    "arch_slug": "allometric_sma",
+    "arch_zh": "异速生长标度与 SMA 斜率",
+    "study_zh": "全球生物群系净初级生产力与降水异速标度",
+    "study_en": "Allometric scaling of biome NPP versus annual precipitation across climate zones",
+    "script_name": "ex_099_global_change_meta_allometric_sma.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_099_global_change_meta_allometric_sma.png",
+    "spec": {
+      "groups": [
+        "Tropical",
+        "Subtrop.",
+        "Temp.",
+        "Boreal",
+        "Dryland"
+      ],
+      "xl": "log$_{10}$(MAP, mm)",
+      "yl": "log$_{10}$(NPP)"
+    }
+  },
+  {
+    "id": 100,
+    "code": "100",
+    "palette_zh": "万象归真",
+    "theme_id": "theme_10_global_change_meta",
+    "theme_short": "global_change_meta",
+    "theme_zh": "全球变化控制实验与多因子荟萃合成",
+    "theme_en": "Global Change Experiments & Meta-Analysis",
+    "arch_id": "A25",
+    "arch_slug": "circular_diel_overlap",
+    "arch_zh": "24 小时昼夜节律与生态位重叠",
+    "study_zh": "生态站昼夜碳水交换峰值节律与时间重叠度",
+    "study_en": "Circular 24-hour carbon-water flux timing and diel overlap across station guilds",
+    "script_name": "ex_100_global_change_meta_circular_diel_overlap.py",
+    "fig_rel": "examples/figures/theme_10_global_change_meta/ex_100_global_change_meta_circular_diel_overlap.png",
+    "spec": {
+      "guilds": [
+        "GPP",
+        "ET",
+        "Reco",
+        "VPD"
+      ],
+      "ov_pair": [
+        "GPP",
+        "ET"
+      ],
+      "yl": "Normalized density"
+    }
+  }
+]

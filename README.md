@@ -15,6 +15,11 @@
 
 未测项目：尚未做实体黑白激光打印和 CMYK 印刷色域测试。若稿件要求黑白打印，多组曲线除了颜色外仍需同时区分线型或散点形状。
 
+## 100 个独立生态学论文样例（examples）
+
+除以下 100 张统一 9 联对比卡外，仓库新增 [examples/](examples/README.md) 目录：把 100 套配色一一对应到 100 个互不重复的模拟生态学研究问题，涵盖 25 类常见论文图型（如 Mantel 关联网络、Meta 森林图、泰勒图、结构方程路径图、UpSet 多因子组合、桑基预算图、Hovmöller 时空图、空间格网异常场、异速生长与 24 小时节律重叠），每张图均附独立可运行的 Python 脚本。
+
+![25 类生态学论文图型总览](examples/overviews/examples_master_25_archetypes.png)
 ## 总览海报
 
 ![100 套低饱和生态学科研配色总览](overviews/master_100_swatches.png)
